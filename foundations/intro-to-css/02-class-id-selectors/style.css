@@ -1,1 +1,24 @@
 /* Add CSS Styling */
+/* Add properties to class1 */
+.class1 {
+    background-color: rgb(255, 192, 203);
+    font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+
+/* Add properties to class2 */
+.class2 {
+    font-size: 24px;
+}
+
+/* Add properties to id1 */
+#id1 {
+    color: blue;
+    font-size: 36px;
+}
+
+/* Add properties to id2 */
+#id2 {
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
