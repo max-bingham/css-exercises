@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+/* define unique class properties */
+.black {
+    color: white;
+    background-color: black;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+/* use a grouping selector to apply to both */
+.black,
+.yellow {
+    font-size: 28px;
+    font-family: Helvetica, "Times New Roman", sans-serif;
+}
