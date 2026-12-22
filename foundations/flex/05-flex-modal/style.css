@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
+/* Use a global border around all elements to help me understand how elements are structured */
+/* * {
+  border: 1px solid red;
+} */
+
 html, body {
   height: 100%;
 }
@@ -20,6 +25,28 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Put the header and close button into an flex container so they're inline */
+.header-close {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+/* Style the text contained in .header, making it bold and larger */
+.header {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* style .text so there is a gap between itself and the button below */
+.text {
+  margin-bottom: 8px;
 }
 
 .icon {
@@ -33,6 +60,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  /* prevent the icon from being squashed */
+  flex-shrink: 0;
 }
 
 .close-button {

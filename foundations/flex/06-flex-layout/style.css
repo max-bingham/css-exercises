@@ -1,10 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
+/* as usual use a border so I can see the boxes for debugging without chrometools */
+/* * {
+  border: 1px solid red;
+} */
+
 body {
   height: 100vh;
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  /* make body a flex box so we can space the header, content and footer about the center */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 img {
@@ -13,9 +22,12 @@ img {
 
 button {
   font-family: Roboto, sans-serif;
-  border: none;
-  border-radius: 8px;
+  /* I want to style the buttons, so we'll add light borders and smooth them */
+  border: 1px solid #ddd;
+  border-radius: 16px;
   background: #eee;
+  /* we need the buttons to have some padding for aesthetics */
+  padding: 8px;
 }
 
 input {
@@ -23,4 +35,59 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+/* Style the links, we want them to be inline in the header and footer 
+we want to remove the blue colour, bullets and underline */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  /* make the list a flex item so its children default to inline */
+  display: flex;
+  /* add a gap between the items in the list so they aren't touching eachother on the screen */
+  gap: 16px;
+}
+
+/* this removes the line under our links */
+a {
+  text-decoration: none;
+  color: rgb(85, 85, 85);
+  /* header and footer items should be in smaller font, we do this by specifying it for links globally */
+  font-size: 14px;
+}
+
+/* The links in the lists are themselves inline, but we want the lists in footer and header 
+to be inline as well, so we make .header and .footer flex boxes 
+then we spread them with justify-content so they move to the left and right */
+.header,
+.footer {
+  display: flex;
+  justify-content: space-between;
+  /* add padding to the header and footer for aesthetics */
+  padding: 8px;
+}
+
+/* The footer has to have a light gray background 
+I opted to use a darker gray than asked for so its easier for me to see */
+.footer {
+  background-color: #d4d4d4;
+}
+
+/* we need the elements of .content to be horizontally centered 
+and organised in a column, not a row 
+by using flex-direction: column; the items are horizontally centered by default */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* We need space between the children of .content, which we'll do with gap */
+  gap: 8px;
+}
+
+/* Add a gap between elements of the link list boxes 
+we could also do this with margin: 0 Xpx */
+.left-links,
+.right-links {
+  gap: 8px;
 }

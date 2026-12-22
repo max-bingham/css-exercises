@@ -10,6 +10,32 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+/* The descriptive text (.text) is always centered */
+.text {
+  text-align: center;
+}
+
+/* Organise all the different plants */
+.all-plants {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 52px;
+}
+
+/* Organise the images and texts within .plant boxes */
+.plant {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
 }
 
 /* do not edit this footer */
@@ -24,3 +50,8 @@ img {
   justify-content: center;
   background: #eee;
 }
+
+/* this is a quick check to look at all the boxes on my page */
+/* * {
+  border: 1px solid red;
+} */

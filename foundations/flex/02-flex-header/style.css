@@ -1,6 +1,13 @@
 .header  {
   font-family: monospace;
   background: papayawhip;
+  /* make the header a flex container so its children are inline */
+  display: flex;
+  /* spread the three children of the container about the center evenly */
+  justify-content: space-between;
+  /* spread them also vertically for symmetry */
+  align-items: center;
+  padding: 8px;
 }
 
 .logo {
@@ -14,6 +21,13 @@
 ul {
   /* this removes the dots on the list items*/
   list-style-type: none;
+  /* make the list a flex container so its children are inline by default */
+  display: flex;
+  /* adds a gap between the children/list items */
+  gap: 8px;
+  /* remove the default padding and margin from a list block */
+  margin: 0;
+  padding: 0;
 }
 
 a {

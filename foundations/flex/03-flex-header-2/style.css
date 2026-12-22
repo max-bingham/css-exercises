@@ -12,6 +12,14 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  /* center the children of .header vertically */
+  align-items: center;
+  justify-content: space-between;
+  /* add padding to the header container so text isn't touching the edges of our screen */
+  padding: 8px;
+  /* add a gap between the children of .header for general aesthetics */
+  gap: 16px;
 }
 
 .profile-image {
@@ -45,4 +53,20 @@ a {
 
 ul {
   list-style-type: none;
+  /* make the list a flex item so its children default to inline */
+  display: flex;
+  /* remove the default padding and margin of lists */
+  margin: 0;
+  padding: 0;
+  /* add a gap between the items in the list so they aren't touching eachother on the screen */
+  gap: 16px;
+}
+
+.left,
+.right {
+  display: flex;
+  /* vertically center the children of .header */
+  align-items: center;
+  /* add a gap between the children of the children of .header */
+  gap: 16px;
 }
